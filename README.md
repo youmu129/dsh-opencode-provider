@@ -43,7 +43,9 @@ pnpm test      # Node ≥24 原生 type-strip 跑 node:test，单进程聚合入
 
 ## 状态
 
-- 初版（2026-11-27）：六模型种子；build + 9 单测全绿；种子经本机安装版 dsh-llm-pi-ai（0.2.2-rc.1 + pi-ai 1.5.2）严格解析与桩 fetch 校验——六模型全部物化、可选档位与默认档位正确、23 个桩请求符合 Go 线上约定（`max_tokens`、`reasoning_effort` 档位映射、DeepSeek 思考开关、strict 工具模式、`x-opencode-session` 会话头、不发 `store`）；GUI 目检与 `OPENCODE_API_KEY` 凭证录入待做。
+- 初版（2026-11-27）：六模型种子；build + 9 单测全绿；种子经本机安装版 dsh-llm-pi-ai（0.2.2-rc.1 + pi-ai 1.5.2）严格解析与桩 fetch 校验——六模型全部物化、可选档位与默认档位正确、23 个桩请求符合 Go 线上约定（`max_tokens`、`reasoning_effort` 档位映射、DeepSeek 思考开关、strict 工具模式、`x-opencode-session` 会话头、不发 `store`）。
+- 安装（2026-11-27）：经 `plugin_manager install_bundle` link 安装进 web profile，`application: applied`，运行中后端插件行 `active`（HMR 经 profile manifest 变化热载）。播种写入在 HMR 挂载路径不落盘（四家 provider 插件同款已知行为，重启后由标准启动路径完成）；已按 Models 页同款写入路径把种子手工同步进用户层 `cordis.patch.yml` 的 `opencode-go` 路由（经脚本核验与种子深度一致并通过 Config 严格解析 / assertServiceable），`dump-config` 确认生效配置含六模型，重启后种子权威核对为零覆写。
+- **待办**：GUI 目检 Models 页出现「OpenCode Go」供应商及六模型（刷新页面）+ `OPENCODE_API_KEY` 凭证录入（Go 订阅 Key，设置 > 凭证）+ 真实请求验证。
 
 ## 约定
 

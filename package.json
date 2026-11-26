@@ -1,0 +1,38 @@
+{
+  "name": "dsh-opencode-provider",
+  "version": "0.1.0",
+  "description": "DSH 插件：播种 OpenCode Go 供应商（https://opencode.ai/inference/go），提供 deepseek-v4.1-flash、gemini-4-argon、glm-5.3、hy4、kimi-k3.1-pro、qwen4-max 六个模型（按模型 id 字典序）。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "lib",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "keywords": [
+    "dsh-plugin"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "test": "node test/run-all.ts"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "devDependencies": {
+    "tsdown": "^0.23.0",
+    "typescript": "^7.0.2"
+  }
+}

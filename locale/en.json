@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "OpenCode Go provider",
+    "description": "Seeds the OpenCode Go route (https://opencode.ai/inference/go; requires a Go subscription) into the Models page with six curated models, ordered by model id: deepseek-v4.1-flash, gemini-4-argon, glm-5.3, hy4, kimi-k3.1-pro and qwen4-max (all with text and image input except the text-only GLM-5.3; reasoning efforts follow each model's Go catalog entry, default high; hy4 and qwen4-max are only offered on Go). The seed is authoritative: it is re-applied on every start, so manual edits to this route in Models are overwritten; uninstall the plugin to customize or remove the route. The API key resolves per request from the OPENCODE_API_KEY credential (Settings > Credentials or the environment); no key is stored in the plugin."
+  }
+}

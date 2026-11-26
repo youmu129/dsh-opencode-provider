@@ -1,0 +1,11 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M18 6.5L27.96 12.25V23.75L18 29.5L8.04 23.75V12.25L18 6.5Z" stroke="url(#opencode-provider-hex)" stroke-width="2.5" stroke-linejoin="round" />
+  <path d="M13 18H22" stroke="#F2A93B" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M18 14L22 18L18 22" stroke="#F2A93B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <defs>
+    <linearGradient id="opencode-provider-hex" x1="8" y1="6.5" x2="28" y2="29.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5BD1E5" />
+      <stop offset="1" stop-color="#7C6CF6" />
+    </linearGradient>
+  </defs>
+</svg>

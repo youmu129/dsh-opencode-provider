@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "OpenCode Go 供应商",
+    "description": "向 Models 页播种 OpenCode Go 路由（https://opencode.ai/inference/go，需 Go 订阅），提供六个精选模型，按模型 id 字典序：deepseek-v4.1-flash、gemini-4-argon、glm-5.3、hy4、kimi-k3.1-pro、qwen4-max（除 GLM-5.3 仅文本外均为 text+image 输入，推理档位按各模型 Go 目录声明，默认 high；hy4 与 qwen4-max 仅 Go 目录提供）。种子权威：每次启动自动重新同步，Models 页对该路由的手工编辑会被覆写；要自定义或移除请卸载本插件。API Key 经 OPENCODE_API_KEY 凭证按请求解析（设置 > 凭证或环境变量），插件不存储密钥。"
+  }
+}
